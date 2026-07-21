@@ -1,8 +1,8 @@
 # Michelle Okolie
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E86AB&center=true&vCenter=true&width=500&lines=CS+Honours+student+at+the+University+of+Manitoba;Building+things+that+sometimes+get+used;Currently+doing+IAM+work+%2B+TAing+intro+CS)](https://git.io/typing-svg)
-
-I build stuff.
+    
+I build stuff. \
+Honours CS @ UManitoba.
 
 ## Projects
 
