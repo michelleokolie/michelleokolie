@@ -28,4 +28,4 @@ Java, Python, TypeScript, GDScript, HTML/CSS. React Native, Expo, Godot. Active 
 ## Contact
 
 - LinkedIn: [linkedin.com/in/michelleokolie](https://linkedin.com/in/michelleokolie)
-- Email: [michelleokolie11@gmail.com](mailto:your.email@example.com)
+- Email: [michelleokolie11@gmail.com](mailto:michelleokolie11@gmail.com)
